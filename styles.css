@@ -1,0 +1,81 @@
+
+body{
+     user-select: none;          /* standard */
+    -webkit-user-select: none;  /* Chrome, Safari */
+    -moz-user-select: none;     /* Firefox */
+    -ms-user-select: none;      /* IE/Edge */
+    display: flex;
+    justify-content: center;  
+    align-items: center;     
+    height: 100vh;            
+    margin: 0;                
+    background-color: #f0f0f0; 
+}
+#countLabel{
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;
+    display:block;
+    text-align: center;
+    font-size: 8em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#btnContainer{
+    display: flex;             /* make children flexible */
+    justify-content: center;   /* center horizontally */
+    align-items: center;       /* align vertically */
+    gap: 20px;                 /* space between buttons */
+    flex-wrap: wrap;           /* wrap if screen is too small */
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+    max-width: 600px;
+    width: 90%;
+    min-height: 400px;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.329);
+    background-color: white;
+}
+
+.buttons{
+    font-size: 2rem;
+    padding: 10px 20px;       /* make all buttons same padding */
+    transform: scale(1);
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+    transition: 0.25s;
+    border-radius: 10px;
+    user-select: none;
+
+}
+#increaseBtn:hover{
+    color:rgb(255, 255, 255);
+    background-color: rgb(60, 255, 0);
+}
+#decreaseBtn:hover{
+
+    color:rgb(255, 255, 255);
+    background-color: rgb(255, 0, 0);
+}
+#resetBtn:hover{
+
+    color:rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+}
+/* .buttons:active {
+    transform: scale(0.9); 
+} */
+#increaseBtn:active{
+    color:rgb(60, 255, 0);
+    background-color: rgb(255, 249, 249);
+}
+#decreaseBtn:active{
+    color:rgb(255, 0, 0);
+    background-color: rgb(255, 249, 249);
+}
+#resetBtn:active{
+    color:rgb(0, 0, 0);
+    background-color: rgb(255, 249, 249);
+}
+
